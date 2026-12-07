@@ -2,13 +2,22 @@
 
 Software engineering student at Sphinx University, Egypt, studying AI Systems Engineering. I build systems that replace manual work.
 
-Python, Flask, SQLAlchemy, Flutter.
+Python · Flask · SQLAlchemy · Flutter
 
-## What I have built
+## What I've built
 
-- **Kayan Academy management system** — a Flask and SQLAlchemy application for an academy with more than 500 students: students, attendance, subscriptions, payroll, inventory and cash registers. Complete and ready to deploy; rollout at the academy is pending. [repo](https://github.com/soliman719/kayan-academy-system)
-- **QuantRAG** — contributed to the retrieval pipeline of a citation-grounded RAG system for quantitative finance. [repo](https://github.com/soliman719/quantrag-rag)
-- **EMS** — design documentation and Arabic PDF rendering fixes for a team event-ticketing system. [docs](https://github.com/soliman719/Event-Management-System-Docs) · [code](https://github.com/soliman719/Event-Management-System)
-- **cartpole-dqn** — a DQN agent that learns to balance CartPole. [repo](https://github.com/soliman719/cartpole-dqn)
+**Kayan Academy management system** — a Flask and SQLAlchemy app for an academy with more than 500 students: students, attendance, subscriptions, payroll, cards and reports. Complete and ready to deploy; rollout at the academy is pending.
+[Code](https://github.com/soliman719/kayan-academy-system)
 
-Email: solimanwaleed245@gmail.com
+**QuantRAG** — a citation-grounded RAG system for quantitative finance. I built the retrieval pipeline and produced the team's presentation and report.
+[Code](https://github.com/soliman719/quantrag-rag)
+
+**CartPole DQN** — a reinforcement learning agent that learns to balance a pole.
+[Code](https://github.com/soliman719/cartpole-dqn)
+
+**Event Management System** — a team event-ticketing system. I wrote the design documentation and fixed Arabic text rendering in the generated ticket PDFs.
+[Docs](https://github.com/soliman719/Event-Management-System-Docs) · [Code](https://github.com/soliman719/Event-Management-System)
+
+## Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/soliman-alamary/) · solimanwaleed245@gmail.com
