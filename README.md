@@ -1,16 +1,14 @@
-## Hi there 👋
+# Soliman Waleed
 
-<!--
-**soliman719/soliman719** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering student at Sphinx University, Egypt, studying AI Systems Engineering. I build systems that replace manual work.
 
-Here are some ideas to get you started:
+Python, Flask, SQLAlchemy, Flutter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I have built
+
+- **Kayan Academy management system** — a Flask and SQLAlchemy application for an academy with more than 500 students: students, attendance, subscriptions, payroll, inventory and cash registers. Private while it is prepared for deployment.
+- **QuantRAG** — contributed to the retrieval pipeline of a citation-grounded RAG system for quantitative finance. [repo](https://github.com/akram-ehab-abdelhakam/quantrag-deploy)
+- **EMS** — design documentation and Arabic PDF rendering fixes for a team event-ticketing system. [docs](https://github.com/soliman719/Event-Management-System-Docs) · [code](https://github.com/soliman719/Event-Management-System)
+- **cartpole-dqn** — a DQN agent that learns to balance CartPole. [repo](https://github.com/soliman719/cartpole-dqn)
+
+Email: solimanwaleed245@gmail.com
